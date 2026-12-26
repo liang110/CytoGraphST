@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use CytoGraphST in your research, please cite the accompanying manuscript."
+title: "CytoGraphST links cell-level expression prediction to normalized regional gene totals in H&E images"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/liang110/CytoGraphST"
+url: "https://github.com/liang110/CytoGraphST"
+authors:
+  - family-names: "Xie"
+    given-names: "Liang"
+    affiliation: "Second Affiliated Hospital of Xi'an Jiaotong University; School of Computer Science and Technology, Xi'an Jiaotong University; Shaanxi Engineering Research Center of Medical and Health Big Data"
+  - family-names: "Wang"
+    given-names: "Tianci"
+    affiliation: "Second Affiliated Hospital of Xi'an Jiaotong University; School of Computer Science and Technology, Xi'an Jiaotong University; Shaanxi Engineering Research Center of Medical and Health Big Data"
+  - family-names: "Wang"
+    given-names: "Xiaonan"
+    affiliation: "School of Computer Science and Technology, Xi'an Jiaotong University; Shaanxi Engineering Research Center of Medical and Health Big Data; Nanjing Geneseeq Technology Inc."
+  - family-names: "Wang"
+    given-names: "Xuwen"
+    affiliation: "Second Affiliated Hospital of Xi'an Jiaotong University; School of Computer Science and Technology, Xi'an Jiaotong University; Shaanxi Engineering Research Center of Medical and Health Big Data"
+  - family-names: "Wang"
+    given-names: "Jiayin"
+    email: "wangjiayin@mail.xjtu.edu.cn"
+    affiliation: "Second Affiliated Hospital of Xi'an Jiaotong University; School of Computer Science and Technology, Xi'an Jiaotong University; Shaanxi Engineering Research Center of Medical and Health Big Data"
+  - family-names: "Wang"
+    given-names: "Shenjie"
+    email: "wangshj@xjtu.edu.cn"
+    affiliation: "Second Affiliated Hospital of Xi'an Jiaotong University; School of Computer Science and Technology, Xi'an Jiaotong University; Shaanxi Engineering Research Center of Medical and Health Big Data"
+keywords:
+  - spatial transcriptomics
+  - computational pathology
+  - gene expression prediction
+  - cell graph
+  - transformer
+  - regional abundance estimation

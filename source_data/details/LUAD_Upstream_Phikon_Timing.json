@@ -1,0 +1,97 @@
+{
+  "status": "measured",
+  "patient": "P11",
+  "roi": 57,
+  "tissue": "LUAD",
+  "input_positions": "StarDist 2x",
+  "field_selection": "First covered field in ascending ROI order, independent of model performance",
+  "field_um": 320,
+  "halo_um": 60,
+  "core_nuclei": 333,
+  "core_plus_halo_nuclei": 588,
+  "mpp": 0.5,
+  "scales_um": [
+    32,
+    112,
+    448
+  ],
+  "input_pixels": [
+    224,
+    224
+  ],
+  "batch_size": 48,
+  "repetitions": 3,
+  "warmup": "One batch per scale before all timed passes",
+  "gpu": "NVIDIA RTX 2000 Ada Generation",
+  "torch_version": "2.6.0+cu124",
+  "cuda_version": "12.4",
+  "model": "owkin/phikon-v2",
+  "offline": true,
+  "autocast": "BF16",
+  "parameters": 303351808,
+  "trainable_parameters": 0,
+  "forward_scope": "Sum of CUDA events around frozen model(pixel_values=...) across all batches. Excludes image I/O, preparation, host transfers, loading and detection.",
+  "wall_scope": "Synchronized wall time from crop reads through returned CPU embeddings. Excludes detection, model load, graph decoding, interpolation and morphology.",
+  "protocol": "Primary: 3 independent patches per detected core nucleus. Secondary: project grid extraction with all 32-um centers plus 112/448-um vertices at 56/112-um strides. Both throughput denominators use core nuclei per field.",
+  "started_utc": "2026-12-23T04:34:27.857793+00:00",
+  "per_core_nucleus_three_scales": {
+    "patches_per_scale": [
+      333,
+      333,
+      333
+    ],
+    "passes": [
+      {
+        "forward_seconds": 5.560513595581055,
+        "crop_to_embeddings_wall_seconds": 9.198516500066034,
+        "batches": 21
+      },
+      {
+        "forward_seconds": 5.593726013183594,
+        "crop_to_embeddings_wall_seconds": 7.819263100042008,
+        "batches": 21
+      },
+      {
+        "forward_seconds": 5.610688537597656,
+        "crop_to_embeddings_wall_seconds": 7.956745099974796,
+        "batches": 21
+      }
+    ],
+    "median_forward_seconds_per_field": 5.593726013183594,
+    "core_nuclei_per_second": 59.530981534520585,
+    "median_crop_to_embeddings_wall_seconds_per_field": 7.956745099974796,
+    "wall_core_nuclei_per_second": 41.85128413891942
+  },
+  "fixed_grid_core_and_halo": {
+    "patches_per_scale": [
+      588,
+      81,
+      25
+    ],
+    "passes": [
+      {
+        "forward_seconds": 4.167391792297363,
+        "crop_to_embeddings_wall_seconds": 6.524712400045246,
+        "batches": 16
+      },
+      {
+        "forward_seconds": 3.935942352294922,
+        "crop_to_embeddings_wall_seconds": 4.137194900074974,
+        "batches": 16
+      },
+      {
+        "forward_seconds": 3.9634214477539063,
+        "crop_to_embeddings_wall_seconds": 4.179421599954367,
+        "batches": 16
+      }
+    ],
+    "median_forward_seconds_per_field": 3.9634214477539063,
+    "core_nuclei_per_second": 84.01831710042165,
+    "median_crop_to_embeddings_wall_seconds_per_field": 4.179421599954367,
+    "wall_core_nuclei_per_second": 79.67609680814108
+  },
+  "seconds_per_field": 5.593726013183594,
+  "nuclei_per_second": 59.530981534520585,
+  "peak_allocated_GiB": 1.4552698135375977,
+  "finished_utc": "2026-12-23T04:35:11.838809+00:00"
+}

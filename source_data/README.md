@@ -1,0 +1,42 @@
+# Source Data Index (50 Files: 26 Summary CSVs + 24 Granular Files)
+
+This directory contains the **50** result files (`26` summary/patient CSVs in `source_data/` and `23` granular CSVs + `1` timing JSON in `source_data/details/`) supporting **Tables 1–7**, **Figures 1–6**, **Tables S1A–S7E** and **Figure S1**, indexed in [`../manifests/MODEL_EVALUATION_MANIFEST.json`](../manifests/MODEL_EVALUATION_MANIFEST.json).
+
+## 1. Summary, Patient & Paired-Contrast Tables (`source_data/` — 26 CSVs)
+
+| File | Display Mapping & Statistical Unit |
+|---|---|
+| [`LUAD_External_Baselines_Summary.csv`](LUAD_External_Baselines_Summary.csv), [`LUAD_External_Baselines_Patient.csv`](LUAD_External_Baselines_Patient.csv) | `Tables 3, S1A, S2A, S3A`, `Fig. 2a,b` — `14` LUAD predictors across `Reference` and `StarDist 2×` (`4` patients equally weighted over `3` seeds) |
+| [`LUAD_Ablations_All12Arms_Summary.csv`](LUAD_Ablations_All12Arms_Summary.csv), [`LUAD_Ablations_All12Arms_Patient.csv`](LUAD_Ablations_All12Arms_Patient.csv) | `Tables 4, S4A–E`, `Figs. 2c, 3a–c` — `CytoGraphST` and `11` matched ablations (`Norm` and `Row` WAPE across `4` patients × `3` seeds) |
+| [`Table_S4F_LUAD_ErrorComponents_Paired.csv`](Table_S4F_LUAD_ErrorComponents_Paired.csv) | `Table S4F` — paired LUAD `ΔE−`, `ΔE+`, `ΔWAPE`, `ΔPCC` and descriptive `/4`, `/12` win counts |
+| [`LUAD_Covered55_RefPCC.csv`](LUAD_Covered55_RefPCC.csv) | `Table S3B` — Reference `All-PCC` and `SVG50` on `65` nonempty (`39,441` cells) vs `55` covered cores (`35,975` cells) |
+| [`LUAD_CommonSelection_Summary.csv`](LUAD_CommonSelection_Summary.csv) | `Table S3C` — `48`-fit comparison under shared `45`-epoch schedule and WAPE-gated checkpoint selection |
+| [`LUAD_Decoupled_Alpha100.csv`](LUAD_Decoupled_Alpha100.csv), [`LUAD_Decoupled_Alpha070.csv`](LUAD_Decoupled_Alpha070.csv) | `Table 5`, `Fig. 4a,c` — equal-total cellular projections (`α = 1.0` and `0.70`) and distance-band contrasts |
+| [`Table_S5D_EqualTotal_Patient.csv`](Table_S5D_EqualTotal_Patient.csv) | `Table S5D` — per-patient equal-total differences (`α = 1.0` minus `CytoGraphST`) and leave-one-patient-out `ΔAll-PCC` |
+| [`LUAD_Lineage_and_LocalContrast.csv`](LUAD_Lineage_and_LocalContrast.csv), [`LUAD_Paired_Lineage_28Groups.csv`](LUAD_Paired_Lineage_28Groups.csv) | `Tables S5A–B`, `Fig. 4b,c` — `28` nested patient×group marker-excluded correlations and `<15 μm` contrast summaries |
+| [`Table_S5E_Same_vs_CrossGroup_LocalContrast.csv`](Table_S5E_Same_vs_CrossGroup_LocalContrast.csv) | `Table S5E` — `<15 μm` same-group vs cross-group neighbouring-cell contrasts across all genes and marker-excluded panels |
+| [`LUAD_RowSum_Audit.csv`](LUAD_RowSum_Audit.csv), [`LUAD_Library_Scale.csv`](LUAD_Library_Scale.csv), [`LUAD_Downstream_Efficiency.csv`](LUAD_Downstream_Efficiency.csv) | `Table S5C`, `Table S2B`, `Table 2`, `Fig. 1c, 4c` — predicted row sums `S_i / M`, fold medians `M` and preloaded GPU throughput |
+| [`CHUV_Baseline_Transfer.csv`](CHUV_Baseline_Transfer.csv), [`CHUV_Mechanism_Transfer_Summary.csv`](CHUV_Mechanism_Transfer_Summary.csv), [`CHUV_Mechanism_Transfer_Patient.csv`](CHUV_Mechanism_Transfer_Patient.csv) | `Tables 6, S6A–B`, `Fig. 5a,b` — zero-shot external transfer across `L1, L3` (slide A) and `L7` (slide B) on `5,001` shared genes |
+| [`Table_S6D_CHUV_Paired_Consistency.csv`](Table_S6D_CHUV_Paired_Consistency.csv) | `Table S6D` — CHUV paired differences across `3` patients, `12` patient×source-fold pairs and `36` runs |
+| [`Detection_Completeness_Audit.csv`](Detection_Completeness_Audit.csv) | `Table 1`, `Table S6C`, `Fig. 5c` — `StarDist 2×` matching recall/precision, density thirds and CHUV registration checks |
+| [`HER2ST_External_Baselines_Summary.csv`](HER2ST_External_Baselines_Summary.csv), [`HER2ST_External_Baselines_Patient.csv`](HER2ST_External_Baselines_Patient.csv), [`HER2ST_Spot_vs_Section_Patient.csv`](HER2ST_Spot_vs_Section_Patient.csv) | `Tables 7, S7A–C`, `Figs. 6a–d, S1b` — `8`-patient HER2ST `10`-method spot and section benchmark |
+| [`Table_S7D_HER2ST_Seed42_Policies.csv`](Table_S7D_HER2ST_Seed42_Policies.csv), [`Table_S7E_HER2ST_Weighting_Sensitivity.csv`](Table_S7E_HER2ST_Weighting_Sensitivity.csv) | `Fig. S1a`, `Tables S7D–E` — paired seed-42 selection rules and `36`- vs `34`-section weighting sensitivity |
+
+## 2. Granular Per-Seed, Per-Fit, Per-Field, Per-Gene & Per-Cell Files (`source_data/details/` — 24 Files)
+
+| File | Granularity & Verification Scope |
+|---|---|
+| [`details/LUAD_External_Baselines_PerSeed.csv`](details/LUAD_External_Baselines_PerSeed.csv) | `304` patient×seed×route records across all `14` LUAD predictors (`Tables 3, S1A, S2A, S3A`) |
+| [`details/LUAD_Ablations_All12Arms_PerSeed.csv`](details/LUAD_Ablations_All12Arms_PerSeed.csv) | `288` patient×seed×route records across `CytoGraphST` and `11` matched ablations (`Tables 4, S4A–F`, `Fig. 3`) |
+| [`details/LUAD_Fit_Ledger_All144Fits.csv`](details/LUAD_Fit_Ledger_All144Fits.csv) | `144`-fit selected epochs, validation metrics, fold anchors and selection tiers (`Table S1B, Part C`) |
+| [`details/Supplementary_Data_Validation_22Configs.csv`](details/Supplementary_Data_Validation_22Configs.csv) | Seed-42 validation summary across `22` candidate configurations (`Supplementary Note 2`) |
+| [`details/Table_S3C_CommonSelection_Ledger.csv`](details/Table_S3C_CommonSelection_Ledger.csv), [`details/Table_S3C_CommonSelection_PerSeed.csv`](details/Table_S3C_CommonSelection_PerSeed.csv) | `48`-fit selection ledger and `96`-row per-seed scores under shared optimization (`Table S3C`) |
+| [`details/LUAD_Nuclear_Area_Provenance.csv`](details/LUAD_Nuclear_Area_Provenance.csv) | Per-patient LUAD Xenium registration × node-QC cell counts (`Supplementary Note 1`) |
+| [`details/LUAD_ShortRange_lt15um_ByGene.csv`](details/LUAD_ShortRange_lt15um_ByGene.csv), [`details/LUAD_ShortRange_SufficientStats.csv`](details/LUAD_ShortRange_SufficientStats.csv), [`details/LUAD_Poisson_ShotNoise_ByGene.csv`](details/LUAD_Poisson_ShotNoise_ByGene.csv) | `61,212` patient×seed×gene `<15 μm` difference sums of squares, `180`-row distance-band statistics and `20,404` raw-count Poisson ratios (`Tables 5B, S5B`, `Fig. 4c`, `Note 3`) |
+| [`details/LUAD_55CoveredFields_BiasRank.csv`](details/LUAD_55CoveredFields_BiasRank.csv), [`details/Figure_2d_4d_P11_ROI269_Cells.csv`](details/Figure_2d_4d_P11_ROI269_Cells.csv) | `55` covered LUAD fields ranked by signed bias (`P11 region 269` = rank `28/55`) and `1,323` window cells (`682` core, `20` zoom cells; `Figs. 2d, 4d`) |
+| [`details/LUAD_Upstream_Phikon_Timing.json`](details/LUAD_Upstream_Phikon_Timing.json) | `P11 field 57` three-scale `Phikon-v2` encoding timings (`Table 2`, `Fig. 1d`, `Note 4`) |
+| [`details/CHUV_Mechanism_Transfer_PerSeed.csv`](details/CHUV_Mechanism_Transfer_PerSeed.csv), [`details/CHUV_Affine065_AUROC_Protocol_Audit.csv`](details/CHUV_Affine065_AUROC_Protocol_Audit.csv) | `360` source-fold×seed CHUV transfer records (`Tables 6B, S6B, S6D`) and `80`-row row-normalization AUROC check (`Note 2`) |
+| [`details/Detection_Completeness_PerField.csv`](details/Detection_Completeness_PerField.csv), [`details/Figure_5c_CHUV_L7_Field34_Detections.csv`](details/Figure_5c_CHUV_L7_Field34_Detections.csv) | `127` covered-field matching records (`Table S6C`) and `476` reference / `170` detected points in `L7 field 34` (`Fig. 5c`) |
+| [`details/HER2ST_All1008_Section_Records.csv`](details/HER2ST_All1008_Section_Records.csv), [`details/HER2ST_Spot_vs_Section_216Records.csv`](details/HER2ST_Spot_vs_Section_216Records.csv) | `1,008` method×seed×section records (`Section WAPE ≤ Spot WAPE`, `Table S7E`) and `216` spot-to-section pooling records (`Table S7C`) |
+| [`details/HER2ST_Seed42_Paired_Selection.csv`](details/HER2ST_Seed42_Paired_Selection.csv), [`details/Table_S1B_HER2ST_Seed42_Selection_Ledger.csv`](details/Table_S1B_HER2ST_Seed42_Selection_Ledger.csv) | Paired seed-42 HER2ST runs and per-patient epoch selection ledger (`Fig. S1a`, `Tables S1B, S7D`) |
+| [`details/HER2ST_Published_Matrix_Mask_Audit.csv`](details/HER2ST_Published_Matrix_Mask_Audit.csv), [`details/HER2ST_Fold_Gene_Panels.csv`](details/HER2ST_Fold_Gene_Panels.csv), [`details/Figure_6e_HER2ST_B1_ERBB2_Spots.csv`](details/Figure_6e_HER2ST_B1_ERBB2_Spots.csv) | `36`-section matrix mask counts, `8 × 785` fold gene panels (`Note 3`) and `295` linear `ERBB2` spot records on `B1` (`Fig. 6e`) |

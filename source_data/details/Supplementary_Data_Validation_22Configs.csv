@@ -1,0 +1,23 @@
+source_table,title,Variant,Params (M),PCC,AUROC,WAPE,RVD,RSE,RMS ratio
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,CytoGraphST,5.267,0.07313,0.71832,0.35217,0.9566,1.00168,0.0683
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,NB,5.005,0.07292,0.71669,0.35389,0.9565,1.00236,0.0728
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Log-head,5.000,0.07311,0.72809,0.47193,0.981,1.00435,0.0776
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Log-head (45 epochs),5.000,0.07311,0.72798,0.47141,0.9813,1.00439,0.0777
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Dual InfoNCE,6.706,0.07268,0.71887,0.34873,0.9535,1.00279,0.0737
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,InfoNCE + self gate,6.831,0.07254,0.71971,0.35073,0.9498,1.00243,0.073
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,InfoNCE + local differences,6.831,0.07246,0.71554,0.34858,0.9614,1.0029,0.0732
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,InfoNCE + shuffled differences,6.831,0.07333,0.72053,0.35239,0.9541,1.00234,0.0717
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Local RVD,5.267,0.07221,0.71911,0.35528,0.9549,1.00313,0.0742
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Feature style mixing,5.267,0.07231,0.71704,0.34994,0.9491,1.00284,0.0745
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Decoupled mass and rank,—,0.07158,0.72809,0.35217,0.9688,0.99897,0.0505
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Coupled scale head,—,0.07084,0.72809,0.35722,0.9777,0.99891,0.0419
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Affine 0.1,—,0.07286,0.72809,0.43561,0.9994,0.99932,0.0074
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Affine 0.25,—,0.07292,0.72809,0.41993,0.9963,0.99868,0.0183
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Affine 0.5,—,0.07299,0.72809,0.39789,0.9865,0.99853,0.0363
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Affine 0.65,—,0.07303,0.72809,0.38752,0.9788,0.99896,0.047
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Affine 0.8,—,0.07306,0.72809,0.37956,0.9704,0.99976,0.0576
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Affine 1.0,—,0.0731,0.72809,0.37288,0.9594,1.00138,0.0716
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Affine (val),—,0.0731,0.72809,0.37288,0.9594,1.00138,0.0716
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Prior-Fit,5.348,0.06743,0.70681,0.36614,0.9895,1.00451,0.0825
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,SHEST-ZINB,77.434,0.06309,0.70334,0.36704,0.974,1.00178,0.0563
+Supplementary_Note_2,LUAD validation across 22 candidate configurations at seed 42,Count,—,0.0,0.5,0.44699,1.0,1.0,0.0
