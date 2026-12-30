@@ -1,0 +1,1157 @@
+{
+  "stats": {
+    "mean": [
+      3.333108901977539,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.6616902947425842,
+      0.5382768511772156,
+      1.0721803903579712,
+      0.7716749310493469,
+      0.41402387619018555,
+      2.6408565044403076,
+      3.940840721130371,
+      2.1275219917297363
+    ],
+    "sd": [
+      0.4496477246284485,
+      9.999999747378752e-06,
+      9.999999747378752e-06,
+      9.999999747378752e-06,
+      9.999999747378752e-06,
+      9.999999747378752e-06,
+      9.999999747378752e-06,
+      9.999999747378752e-06,
+      0.31284961104393005,
+      0.2170259952545166,
+      0.8533156514167786,
+      0.21804724633693695,
+      0.11469235271215439,
+      0.5400580763816833,
+      0.520152747631073,
+      0.27153006196022034
+    ],
+    "median": 286.0
+  },
+  "train": [
+    "P17",
+    "P19"
+  ],
+  "test": "P24",
+  "validation": "P11",
+  "validation_support": [
+    57,
+    216,
+    219,
+    222,
+    269,
+    273,
+    278,
+    351,
+    357,
+    370,
+    427,
+    508
+  ],
+  "svg": [
+    987,
+    1082,
+    1900,
+    2818,
+    2874,
+    326,
+    620,
+    4446,
+    677,
+    769,
+    2565,
+    1385,
+    2860,
+    2027,
+    3320,
+    171,
+    2633,
+    593,
+    4640,
+    609,
+    1422,
+    4058,
+    2771,
+    4258,
+    4451,
+    2569,
+    1058,
+    1868,
+    2124,
+    4505,
+    52,
+    3008,
+    2447,
+    2047,
+    2335,
+    878,
+    1424,
+    634,
+    4025,
+    3084,
+    1226,
+    840,
+    126,
+    73,
+    2681,
+    2505,
+    4029,
+    2471,
+    3365,
+    4323
+  ],
+  "hvg": [
+    620,
+    1338,
+    1422,
+    4277,
+    2874,
+    2334,
+    326,
+    2916,
+    2598,
+    4268,
+    52,
+    4451,
+    2072,
+    2073,
+    2335,
+    458,
+    1937,
+    2079,
+    2038,
+    2234,
+    2878,
+    707,
+    2989,
+    4723,
+    4232,
+    4153,
+    4446,
+    1868,
+    4328,
+    4933,
+    2019,
+    1091,
+    3697,
+    4805,
+    634,
+    3049,
+    5006,
+    254,
+    2500,
+    212,
+    2022,
+    3414,
+    4974,
+    677,
+    4258,
+    2511,
+    2565,
+    217,
+    2081,
+    3435
+  ],
+  "evaluation_fields": [
+    {
+      "roi": 67,
+      "x": 7504.0,
+      "y": 1248.0,
+      "nonempty": true,
+      "covered": false,
+      "reference_cells": 155
+    },
+    {
+      "roi": 98,
+      "x": 9904.0,
+      "y": 1728.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 491
+    },
+    {
+      "roi": 144,
+      "x": 7024.0,
+      "y": 2688.0,
+      "nonempty": true,
+      "covered": false,
+      "reference_cells": 202
+    },
+    {
+      "roi": 187,
+      "x": 2704.0,
+      "y": 3648.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 1072
+    },
+    {
+      "roi": 227,
+      "x": 9424.0,
+      "y": 4128.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 854
+    },
+    {
+      "roi": 231,
+      "x": 11344.0,
+      "y": 4128.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 732
+    },
+    {
+      "roi": 240,
+      "x": 3184.0,
+      "y": 4608.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 542
+    },
+    {
+      "roi": 245,
+      "x": 5584.0,
+      "y": 4608.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 1060
+    },
+    {
+      "roi": 261,
+      "x": 784.0,
+      "y": 5088.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 541
+    },
+    {
+      "roi": 265,
+      "x": 2704.0,
+      "y": 5088.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 729
+    },
+    {
+      "roi": 271,
+      "x": 5584.0,
+      "y": 5088.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 1011
+    },
+    {
+      "roi": 273,
+      "x": 6544.0,
+      "y": 5088.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 932
+    },
+    {
+      "roi": 275,
+      "x": 7504.0,
+      "y": 5088.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 839
+    },
+    {
+      "roi": 279,
+      "x": 9424.0,
+      "y": 5088.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 867
+    },
+    {
+      "roi": 282,
+      "x": 10864.0,
+      "y": 5088.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 260
+    },
+    {
+      "roi": 291,
+      "x": 2704.0,
+      "y": 5568.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 654
+    },
+    {
+      "roi": 332,
+      "x": 9904.0,
+      "y": 6048.0,
+      "nonempty": true,
+      "covered": true,
+      "reference_cells": 591
+    },
+    {
+      "roi": 361,
+      "x": 11344.0,
+      "y": 6528.0,
+      "nonempty": false,
+      "covered": false,
+      "reference_cells": 0
+    }
+  ],
+  "training_fields": {
+    "P17": [
+      {
+        "roi": 60,
+        "x": 2064.0,
+        "y": 1152.0,
+        "covered": true,
+        "reference_cells": 726
+      },
+      {
+        "roi": 68,
+        "x": 5904.0,
+        "y": 1152.0,
+        "covered": true,
+        "reference_cells": 464
+      },
+      {
+        "roi": 77,
+        "x": 10224.0,
+        "y": 1152.0,
+        "covered": true,
+        "reference_cells": 618
+      },
+      {
+        "roi": 87,
+        "x": 1584.0,
+        "y": 1632.0,
+        "covered": true,
+        "reference_cells": 637
+      },
+      {
+        "roi": 95,
+        "x": 5424.0,
+        "y": 1632.0,
+        "covered": true,
+        "reference_cells": 219
+      },
+      {
+        "roi": 96,
+        "x": 5904.0,
+        "y": 1632.0,
+        "covered": true,
+        "reference_cells": 390
+      },
+      {
+        "roi": 98,
+        "x": 6864.0,
+        "y": 1632.0,
+        "covered": true,
+        "reference_cells": 380
+      },
+      {
+        "roi": 103,
+        "x": 9264.0,
+        "y": 1632.0,
+        "covered": true,
+        "reference_cells": 543
+      },
+      {
+        "roi": 113,
+        "x": 624.0,
+        "y": 2112.0,
+        "covered": true,
+        "reference_cells": 676
+      },
+      {
+        "roi": 131,
+        "x": 9264.0,
+        "y": 2112.0,
+        "covered": true,
+        "reference_cells": 541
+      },
+      {
+        "roi": 142,
+        "x": 1104.0,
+        "y": 2592.0,
+        "covered": true,
+        "reference_cells": 169
+      },
+      {
+        "roi": 175,
+        "x": 3504.0,
+        "y": 3072.0,
+        "covered": true,
+        "reference_cells": 158
+      },
+      {
+        "roi": 177,
+        "x": 4464.0,
+        "y": 3072.0,
+        "covered": true,
+        "reference_cells": 129
+      },
+      {
+        "roi": 182,
+        "x": 6864.0,
+        "y": 3072.0,
+        "covered": true,
+        "reference_cells": 223
+      },
+      {
+        "roi": 210,
+        "x": 6864.0,
+        "y": 3552.0,
+        "covered": true,
+        "reference_cells": 555
+      },
+      {
+        "roi": 214,
+        "x": 8784.0,
+        "y": 3552.0,
+        "covered": true,
+        "reference_cells": 903
+      },
+      {
+        "roi": 216,
+        "x": 9744.0,
+        "y": 3552.0,
+        "covered": true,
+        "reference_cells": 510
+      },
+      {
+        "roi": 217,
+        "x": 10224.0,
+        "y": 3552.0,
+        "covered": true,
+        "reference_cells": 574
+      },
+      {
+        "roi": 230,
+        "x": 3024.0,
+        "y": 4032.0,
+        "covered": true,
+        "reference_cells": 800
+      },
+      {
+        "roi": 232,
+        "x": 3984.0,
+        "y": 4032.0,
+        "covered": true,
+        "reference_cells": 944
+      },
+      {
+        "roi": 233,
+        "x": 4464.0,
+        "y": 4032.0,
+        "covered": true,
+        "reference_cells": 562
+      },
+      {
+        "roi": 234,
+        "x": 4944.0,
+        "y": 4032.0,
+        "covered": true,
+        "reference_cells": 351
+      },
+      {
+        "roi": 237,
+        "x": 6384.0,
+        "y": 4032.0,
+        "covered": true,
+        "reference_cells": 694
+      },
+      {
+        "roi": 245,
+        "x": 10224.0,
+        "y": 4032.0,
+        "covered": true,
+        "reference_cells": 638
+      },
+      {
+        "roi": 246,
+        "x": 10704.0,
+        "y": 4032.0,
+        "covered": true,
+        "reference_cells": 634
+      },
+      {
+        "roi": 263,
+        "x": 5424.0,
+        "y": 4512.0,
+        "covered": true,
+        "reference_cells": 769
+      },
+      {
+        "roi": 264,
+        "x": 5904.0,
+        "y": 4512.0,
+        "covered": true,
+        "reference_cells": 676
+      },
+      {
+        "roi": 276,
+        "x": 11664.0,
+        "y": 4512.0,
+        "covered": true,
+        "reference_cells": 1295
+      },
+      {
+        "roi": 283,
+        "x": 1584.0,
+        "y": 4992.0,
+        "covered": true,
+        "reference_cells": 786
+      },
+      {
+        "roi": 287,
+        "x": 3504.0,
+        "y": 4992.0,
+        "covered": true,
+        "reference_cells": 1001
+      },
+      {
+        "roi": 292,
+        "x": 5904.0,
+        "y": 4992.0,
+        "covered": true,
+        "reference_cells": 902
+      },
+      {
+        "roi": 296,
+        "x": 7824.0,
+        "y": 4992.0,
+        "covered": true,
+        "reference_cells": 310
+      },
+      {
+        "roi": 303,
+        "x": 11184.0,
+        "y": 4992.0,
+        "covered": true,
+        "reference_cells": 1085
+      },
+      {
+        "roi": 324,
+        "x": 7824.0,
+        "y": 5472.0,
+        "covered": true,
+        "reference_cells": 573
+      },
+      {
+        "roi": 332,
+        "x": 11664.0,
+        "y": 5472.0,
+        "covered": true,
+        "reference_cells": 208
+      },
+      {
+        "roi": 342,
+        "x": 3024.0,
+        "y": 5952.0,
+        "covered": true,
+        "reference_cells": 418
+      },
+      {
+        "roi": 345,
+        "x": 4464.0,
+        "y": 5952.0,
+        "covered": true,
+        "reference_cells": 218
+      },
+      {
+        "roi": 354,
+        "x": 8784.0,
+        "y": 5952.0,
+        "covered": true,
+        "reference_cells": 680
+      },
+      {
+        "roi": 358,
+        "x": 10704.0,
+        "y": 5952.0,
+        "covered": true,
+        "reference_cells": 194
+      },
+      {
+        "roi": 368,
+        "x": 2064.0,
+        "y": 6432.0,
+        "covered": true,
+        "reference_cells": 619
+      },
+      {
+        "roi": 376,
+        "x": 5904.0,
+        "y": 6432.0,
+        "covered": true,
+        "reference_cells": 266
+      },
+      {
+        "roi": 381,
+        "x": 8304.0,
+        "y": 6432.0,
+        "covered": true,
+        "reference_cells": 699
+      },
+      {
+        "roi": 385,
+        "x": 10224.0,
+        "y": 6432.0,
+        "covered": true,
+        "reference_cells": 221
+      },
+      {
+        "roi": 399,
+        "x": 3504.0,
+        "y": 6912.0,
+        "covered": true,
+        "reference_cells": 846
+      },
+      {
+        "roi": 405,
+        "x": 6384.0,
+        "y": 6912.0,
+        "covered": true,
+        "reference_cells": 525
+      },
+      {
+        "roi": 408,
+        "x": 7824.0,
+        "y": 6912.0,
+        "covered": true,
+        "reference_cells": 346
+      },
+      {
+        "roi": 417,
+        "x": 12144.0,
+        "y": 6912.0,
+        "covered": true,
+        "reference_cells": 770
+      },
+      {
+        "roi": 434,
+        "x": 6864.0,
+        "y": 7392.0,
+        "covered": true,
+        "reference_cells": 711
+      },
+      {
+        "roi": 442,
+        "x": 10704.0,
+        "y": 7392.0,
+        "covered": true,
+        "reference_cells": 808
+      },
+      {
+        "roi": 446,
+        "x": 12624.0,
+        "y": 7392.0,
+        "covered": true,
+        "reference_cells": 835
+      },
+      {
+        "roi": 453,
+        "x": 2544.0,
+        "y": 7872.0,
+        "covered": true,
+        "reference_cells": 605
+      },
+      {
+        "roi": 460,
+        "x": 5904.0,
+        "y": 7872.0,
+        "covered": true,
+        "reference_cells": 726
+      },
+      {
+        "roi": 484,
+        "x": 3984.0,
+        "y": 8352.0,
+        "covered": true,
+        "reference_cells": 619
+      },
+      {
+        "roi": 500,
+        "x": 11664.0,
+        "y": 8352.0,
+        "covered": true,
+        "reference_cells": 716
+      },
+      {
+        "roi": 525,
+        "x": 10224.0,
+        "y": 8832.0,
+        "covered": true,
+        "reference_cells": 893
+      },
+      {
+        "roi": 528,
+        "x": 11664.0,
+        "y": 8832.0,
+        "covered": true,
+        "reference_cells": 970
+      },
+      {
+        "roi": 545,
+        "x": 6384.0,
+        "y": 9312.0,
+        "covered": true,
+        "reference_cells": 943
+      },
+      {
+        "roi": 556,
+        "x": 11664.0,
+        "y": 9312.0,
+        "covered": true,
+        "reference_cells": 782
+      },
+      {
+        "roi": 578,
+        "x": 8784.0,
+        "y": 9792.0,
+        "covered": true,
+        "reference_cells": 679
+      },
+      {
+        "roi": 582,
+        "x": 10704.0,
+        "y": 9792.0,
+        "covered": true,
+        "reference_cells": 868
+      }
+    ],
+    "P19": [
+      {
+        "roi": 82,
+        "x": 2096.0,
+        "y": 1696.0,
+        "covered": true,
+        "reference_cells": 161
+      },
+      {
+        "roi": 100,
+        "x": 10736.0,
+        "y": 1696.0,
+        "covered": true,
+        "reference_cells": 706
+      },
+      {
+        "roi": 101,
+        "x": 11216.0,
+        "y": 1696.0,
+        "covered": true,
+        "reference_cells": 409
+      },
+      {
+        "roi": 110,
+        "x": 3056.0,
+        "y": 2176.0,
+        "covered": true,
+        "reference_cells": 235
+      },
+      {
+        "roi": 121,
+        "x": 8336.0,
+        "y": 2176.0,
+        "covered": true,
+        "reference_cells": 223
+      },
+      {
+        "roi": 161,
+        "x": 2576.0,
+        "y": 3136.0,
+        "covered": true,
+        "reference_cells": 215
+      },
+      {
+        "roi": 165,
+        "x": 4496.0,
+        "y": 3136.0,
+        "covered": true,
+        "reference_cells": 239
+      },
+      {
+        "roi": 187,
+        "x": 2576.0,
+        "y": 3616.0,
+        "covered": true,
+        "reference_cells": 271
+      },
+      {
+        "roi": 190,
+        "x": 4016.0,
+        "y": 3616.0,
+        "covered": true,
+        "reference_cells": 271
+      },
+      {
+        "roi": 216,
+        "x": 4016.0,
+        "y": 4096.0,
+        "covered": true,
+        "reference_cells": 288
+      },
+      {
+        "roi": 242,
+        "x": 4016.0,
+        "y": 4576.0,
+        "covered": true,
+        "reference_cells": 267
+      },
+      {
+        "roi": 268,
+        "x": 4016.0,
+        "y": 5056.0,
+        "covered": true,
+        "reference_cells": 307
+      },
+      {
+        "roi": 269,
+        "x": 4496.0,
+        "y": 5056.0,
+        "covered": true,
+        "reference_cells": 214
+      },
+      {
+        "roi": 271,
+        "x": 5456.0,
+        "y": 5056.0,
+        "covered": true,
+        "reference_cells": 245
+      },
+      {
+        "roi": 275,
+        "x": 7376.0,
+        "y": 5056.0,
+        "covered": true,
+        "reference_cells": 216
+      },
+      {
+        "roi": 328,
+        "x": 7856.0,
+        "y": 6016.0,
+        "covered": true,
+        "reference_cells": 266
+      },
+      {
+        "roi": 343,
+        "x": 2576.0,
+        "y": 6496.0,
+        "covered": true,
+        "reference_cells": 282
+      },
+      {
+        "roi": 369,
+        "x": 2576.0,
+        "y": 6976.0,
+        "covered": true,
+        "reference_cells": 344
+      },
+      {
+        "roi": 375,
+        "x": 5456.0,
+        "y": 6976.0,
+        "covered": true,
+        "reference_cells": 334
+      },
+      {
+        "roi": 379,
+        "x": 7376.0,
+        "y": 6976.0,
+        "covered": true,
+        "reference_cells": 632
+      },
+      {
+        "roi": 424,
+        "x": 4016.0,
+        "y": 7936.0,
+        "covered": true,
+        "reference_cells": 524
+      },
+      {
+        "roi": 427,
+        "x": 5456.0,
+        "y": 7936.0,
+        "covered": true,
+        "reference_cells": 541
+      },
+      {
+        "roi": 437,
+        "x": 10256.0,
+        "y": 7936.0,
+        "covered": true,
+        "reference_cells": 287
+      },
+      {
+        "roi": 439,
+        "x": 11216.0,
+        "y": 7936.0,
+        "covered": true,
+        "reference_cells": 268
+      },
+      {
+        "roi": 449,
+        "x": 3536.0,
+        "y": 8416.0,
+        "covered": true,
+        "reference_cells": 647
+      },
+      {
+        "roi": 450,
+        "x": 4016.0,
+        "y": 8416.0,
+        "covered": true,
+        "reference_cells": 608
+      },
+      {
+        "roi": 457,
+        "x": 7376.0,
+        "y": 8416.0,
+        "covered": true,
+        "reference_cells": 356
+      },
+      {
+        "roi": 461,
+        "x": 9296.0,
+        "y": 8416.0,
+        "covered": true,
+        "reference_cells": 472
+      },
+      {
+        "roi": 462,
+        "x": 9776.0,
+        "y": 8416.0,
+        "covered": true,
+        "reference_cells": 562
+      },
+      {
+        "roi": 471,
+        "x": 1616.0,
+        "y": 8896.0,
+        "covered": true,
+        "reference_cells": 355
+      },
+      {
+        "roi": 473,
+        "x": 2576.0,
+        "y": 8896.0,
+        "covered": true,
+        "reference_cells": 931
+      },
+      {
+        "roi": 478,
+        "x": 4976.0,
+        "y": 8896.0,
+        "covered": true,
+        "reference_cells": 712
+      },
+      {
+        "roi": 489,
+        "x": 10256.0,
+        "y": 8896.0,
+        "covered": true,
+        "reference_cells": 473
+      },
+      {
+        "roi": 497,
+        "x": 1616.0,
+        "y": 9376.0,
+        "covered": true,
+        "reference_cells": 241
+      },
+      {
+        "roi": 500,
+        "x": 3056.0,
+        "y": 9376.0,
+        "covered": true,
+        "reference_cells": 711
+      },
+      {
+        "roi": 505,
+        "x": 5456.0,
+        "y": 9376.0,
+        "covered": true,
+        "reference_cells": 729
+      },
+      {
+        "roi": 513,
+        "x": 9296.0,
+        "y": 9376.0,
+        "covered": true,
+        "reference_cells": 338
+      },
+      {
+        "roi": 518,
+        "x": 11696.0,
+        "y": 9376.0,
+        "covered": true,
+        "reference_cells": 757
+      },
+      {
+        "roi": 524,
+        "x": 2096.0,
+        "y": 9856.0,
+        "covered": true,
+        "reference_cells": 265
+      },
+      {
+        "roi": 525,
+        "x": 2576.0,
+        "y": 9856.0,
+        "covered": true,
+        "reference_cells": 468
+      },
+      {
+        "roi": 526,
+        "x": 3056.0,
+        "y": 9856.0,
+        "covered": true,
+        "reference_cells": 947
+      },
+      {
+        "roi": 531,
+        "x": 5456.0,
+        "y": 9856.0,
+        "covered": true,
+        "reference_cells": 701
+      },
+      {
+        "roi": 534,
+        "x": 6896.0,
+        "y": 9856.0,
+        "covered": true,
+        "reference_cells": 675
+      },
+      {
+        "roi": 540,
+        "x": 9776.0,
+        "y": 9856.0,
+        "covered": true,
+        "reference_cells": 222
+      },
+      {
+        "roi": 543,
+        "x": 11216.0,
+        "y": 9856.0,
+        "covered": true,
+        "reference_cells": 555
+      },
+      {
+        "roi": 544,
+        "x": 11696.0,
+        "y": 9856.0,
+        "covered": true,
+        "reference_cells": 527
+      },
+      {
+        "roi": 549,
+        "x": 1616.0,
+        "y": 10336.0,
+        "covered": true,
+        "reference_cells": 308
+      },
+      {
+        "roi": 550,
+        "x": 2096.0,
+        "y": 10336.0,
+        "covered": true,
+        "reference_cells": 246
+      },
+      {
+        "roi": 556,
+        "x": 4976.0,
+        "y": 10336.0,
+        "covered": true,
+        "reference_cells": 596
+      },
+      {
+        "roi": 557,
+        "x": 5456.0,
+        "y": 10336.0,
+        "covered": true,
+        "reference_cells": 720
+      },
+      {
+        "roi": 560,
+        "x": 6896.0,
+        "y": 10336.0,
+        "covered": true,
+        "reference_cells": 428
+      },
+      {
+        "roi": 564,
+        "x": 8816.0,
+        "y": 10336.0,
+        "covered": true,
+        "reference_cells": 567
+      },
+      {
+        "roi": 570,
+        "x": 11696.0,
+        "y": 10336.0,
+        "covered": true,
+        "reference_cells": 551
+      },
+      {
+        "roi": 581,
+        "x": 4496.0,
+        "y": 10816.0,
+        "covered": true,
+        "reference_cells": 470
+      },
+      {
+        "roi": 586,
+        "x": 6896.0,
+        "y": 10816.0,
+        "covered": true,
+        "reference_cells": 743
+      },
+      {
+        "roi": 590,
+        "x": 8816.0,
+        "y": 10816.0,
+        "covered": true,
+        "reference_cells": 663
+      },
+      {
+        "roi": 591,
+        "x": 9296.0,
+        "y": 10816.0,
+        "covered": true,
+        "reference_cells": 728
+      },
+      {
+        "roi": 601,
+        "x": 1616.0,
+        "y": 11296.0,
+        "covered": true,
+        "reference_cells": 279
+      },
+      {
+        "roi": 604,
+        "x": 3056.0,
+        "y": 11296.0,
+        "covered": true,
+        "reference_cells": 403
+      },
+      {
+        "roi": 614,
+        "x": 7856.0,
+        "y": 11296.0,
+        "covered": true,
+        "reference_cells": 691
+      }
+    ]
+  }
+}

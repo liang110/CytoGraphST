@@ -1,0 +1,24 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.cache/
+
+# Raw / processed large histology, spatial & model artifacts
+data/raw/
+data/processed/
+outputs/
+*.h5
+*.h5ad
+*.svs
+*.tif
+*.tiff
+*.ome.tif
+*.ckpt
+*.pt
+*.pth
+*.zip
+*.tar.gz
